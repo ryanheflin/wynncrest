@@ -25,4 +25,7 @@
   </url>
   {% endunless %}
   {% endfor %}
+  <url><loc>https://wynncrestbooks.com/experts-thought-leaders/</loc></url>
+  <url><loc>https://wynncrestbooks.com/authors-organizations/</loc></url>
+  <url><loc>https://wynncrestbooks.com/launch-author-support/</loc></url>
 </urlset>
